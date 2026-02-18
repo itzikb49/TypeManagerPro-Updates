@@ -1,0 +1,13 @@
+{
+  "latestVersion": "1.0.0",
+  "releaseDate": "2026-02-18",
+  "downloadUrl": "https://apps.autodesk.com",
+  "changelog": [
+    "Initial release",
+    "Batch rename with Find/Replace, Prefix, Suffix",
+    "Export/Import to Excel",
+    "All Revit categories including View Types"
+  ],
+  "criticalUpdate": false,
+  "minimumVersion": "1.0.0"
+}
